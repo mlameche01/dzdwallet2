@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DZ Denarius</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">🟣 thirdweb</div>
+  <button class="wallet-btn">Connect Wallet</button>
+</header>
+
+<section class="container">
+
+  <!-- Token Header -->
+  <div class="token-header">
+    <div class="token-left">
+      <img src="https://via.placeholder.com/60" class="token-logo">
+      <div>
+        <h1>DZ Denarius</h1>
+        <div class="badges">
+          <span>Algeria</span>
+          <span>Meme</span>
+          <span>Real Currency</span>
+          <span>Social</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="stat-card">
+      <span>Price</span>
+      <h2>$0.001056</h2>
+    </div>
+    <div class="stat-card">
+      <span>Market Cap</span>
+      <h2>N/A</h2>
+    </div>
+    <div class="stat-card">
+      <span>Volume 24h</span>
+      <h2>N/A</h2>
+    </div>
+  </div>
+
+  <!-- Swap Card -->
+  <div class="swap-container">
+    <div class="swap-card">
+      <div class="tabs">
+        <button class="tab active" data-tab="swap">Swap</button>
+        <button class="tab" data-tab="buy">Buy</button>
+      </div>
+
+      <div class="swap-box">
+        <label>SELL</label>
+        <div class="input-row">
+          <input type="number" placeholder="0.0" id="sellInput">
+          <span>USDC</span>
+        </div>
+      </div>
+
+      <div class="swap-box">
+        <label>BUY</label>
+        <div class="input-row">
+          <input type="number" placeholder="0.0" id="buyInput">
+          <span>DZD</span>
+        </div>
+      </div>
+
+      <button class="primary-btn">Swap</button>
+    </div>
+  </div>
+
+  <!-- Analytics -->
+  <div class="analytics">
+    <h3>Analytics</h3>
+    <div class="chart">
+      <canvas id="chart"></canvas>
+    </div>
+  </div>
+
+  <!-- Transfers -->
+  <div class="transfers">
+    <h3>Recent Transfers</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>FROM</th>
+          <th>TO</th>
+          <th>AMOUNT</th>
+          <th>TIME</th>
+          <th>TX</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>0x98...a8f</td>
+          <td>0x4ef...3bd</td>
+          <td>34,827 DZD</td>
+          <td>3m ago</td>
+          <td>↗</td>
+        </tr>
+        <tr>
+          <td>0x42...df4</td>
+          <td>0x88f...aa1</td>
+          <td>21,654 DZD</td>
+          <td>10m ago</td>
+          <td>↗</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
